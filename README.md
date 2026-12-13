@@ -1,20 +1,27 @@
-# Hi, I'm Soham Sadakal 👋
+<h1 align="center">Hi, I'm Soham Sadakal 👋</h1>
 
-### Software Engineering • Generative AI • Machine Learning
+<h3 align="center">
+Software Engineering • Generative AI • Machine Learning
+</h3>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/soham-sadakal-a03636289/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="mailto:sohamsadakal@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=Kaushal1712&style=for-the-badge&color=blue&label=Profile+Views" alt="Profile Views" />
 </p>
 
 ## 👨‍💻 About Me
 
 Final-year Computer Engineering student passionate about building intelligent, reliable, and practical software systems.
 
-- 🎓 B.E. Computer Engineering
-- 🤖 Exploring Agentic AI & LLM Engineering
-- 💻 Strengthening Data Structures, Algorithms & Competitive Programming
+- 🎓 B.E. Computer Engineering (2027) | CGPA: **9.38/10**
+- 💼 AI/ML Internship at **Celebal Technologies**
+- 🤖 Currently exploring **Agentic AI & LLM Engineering**
+- 💻 Strengthening **Data Structures, Algorithms & Competitive Programming**
 
 ## 🛠️ Tech Stack
 
@@ -59,46 +66,68 @@ Final-year Computer Engineering student passionate about building intelligent, r
 
 ## 🚀 Featured Projects
 
-### 🎥 EduVision RAG — Video Teaching Assistant
+### 🎥 [EduVision RAG — Video Teaching Assistant](https://github.com/Kaushal1712/EduVision-RAG)
 
-A video-based RAG system that transforms educational lectures into searchable knowledge. Supports contextual Q&A, evidence-grounded responses, relevance filtering, and timestamp navigation.
+A video-based RAG system that transforms educational lectures into searchable knowledge. Indexes **18 videos and 1,391 transcript chunks**, supporting contextual Q&A, evidence-grounded responses, relevance filtering, and precise timestamp navigation.
 
 `Python` `Whisper` `BGE-M3` `ChromaDB` `OpenAI` `FFmpeg` `Streamlit`
 
-### 🛡️ Sentinel — Digital Footprint Intelligence
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kaushal1712/EduVision-RAG)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://eduvision-rag.streamlit.app)
 
-An OSINT-based digital footprint analysis platform featuring asynchronous discovery, identity graph visualization, exposure risk scoring, and structured reporting.
+### 🛡️ [Sentinel — Digital Footprint Intelligence](https://github.com/Kaushal1712/Sentinel)
+
+An OSINT-based digital footprint analysis platform featuring asynchronous discovery, identity graph visualization, exposure risk scoring, and structured reporting. Integrates background task processing, secure authentication, and a containerized application stack.
 
 `Python` `Flask` `React` `Celery` `Redis` `SearxNG` `SQLite` `Docker`
 
-### 🚗 Revora — Used-Car Price Estimator
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kaushal1712/Sentinel)
 
-An end-to-end machine learning platform for used-car price estimation, prediction ranges, vehicle comparisons, and market insights.
+### 🚗 [Revora — Used-Car Price Estimator](https://github.com/Kaushal1712/Revora)
+
+An end-to-end machine learning platform trained on **15,602 vehicle listings** for used-car price estimation, prediction ranges, vehicle comparisons, and market insights. Features JWT authentication, Redis caching, API monitoring, and Docker-based deployment.
 
 `Python` `Scikit-learn` `FastAPI` `Streamlit` `Redis` `SQLite` `Docker`
 
-### 📚 IntelliStudy AI — Multi-Document RAG Assistant
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kaushal1712/Revora)
 
-A multi-PDF learning assistant featuring six study modes, context-aware follow-ups, streaming responses, adaptive retrieval, and page-level source citations.
+### 📚 [IntelliStudy AI — Multi-Document RAG Assistant](https://github.com/Kaushal1712/IntelliStudy-AI)
+
+A multi-PDF learning assistant featuring six study modes, context-aware follow-ups, streaming responses, adaptive retrieval, and page-level source citations within session-isolated document workspaces.
 
 `Python` `LangChain` `ChromaDB` `OpenAI` `Streamlit`
 
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kaushal1712/IntelliStudy-AI)
+
+<p align="right">
+  <a href="https://github.com/SohamSadakal31?tab=repositories">Explore all repositories →</a>
+</p>
+
 ## 💻 Coding Profiles
 
-Add your LeetCode, CodeChef, Codeforces and other coding profile links here.
+<p align="center">
+  <a href="https://codeforces.com/profile/soham_7">
+    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
+  </a>
+  <a href="https://leetcode.com/u/Soham_02/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
+  </a>
+  <a href="https://www.codechef.com/users/zest_glim_14">
+    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
+  </a>
+  <a href="https://takeuforward.org/profile/soham2005">
+    <img src="https://img.shields.io/badge/TUF%2B-FF6B00?style=for-the-badge" alt="TUF+" />
+  </a>
+</p>
 
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img width="65%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+  <img width="65%" src="https://streak-stats.demolab.com?user=Kaushal1712&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
 ---
 
 <p align="center">
   <b>Building intelligent systems. Solving meaningful problems.</b>
-</p>
-
-<p align="center">
-  📧 sohamsadakal@gmail.com
 </p>
