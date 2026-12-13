@@ -66,14 +66,14 @@ Final-year Computer Engineering student passionate about building intelligent, r
 
 ## 🚀 Featured Projects
 
-### 🎥 [EduVision RAG — Video Teaching Assistant](https://github.com/Kaushal1712/EduVision-RAG)
+### 🎥 [EduLearn RAG — Video Teaching Assistant](https://github.com/Kaushal1712/EduVision-RAG)
 
 A video-based RAG system that transforms educational lectures into searchable knowledge. Indexes **18 videos and 1,391 transcript chunks**, supporting contextual Q&A, evidence-grounded responses, relevance filtering, and precise timestamp navigation.
 
 `Python` `Whisper` `BGE-M3` `ChromaDB` `OpenAI` `FFmpeg` `Streamlit`
 
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kaushal1712/EduVision-RAG)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://eduvision-rag.streamlit.app)
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SohamSadakal31/EduLearn-RAG)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://edulearn-rag.streamlit.app/)
 
 ### 🛡️ [Sentinel — Digital Footprint Intelligence](https://github.com/Kaushal1712/Sentinel)
 
@@ -81,7 +81,7 @@ An OSINT-based digital footprint analysis platform featuring asynchronous discov
 
 `Python` `Flask` `React` `Celery` `Redis` `SearxNG` `SQLite` `Docker`
 
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kaushal1712/Sentinel)
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SohamSadakal31/Sentinel)
 
 ### 🚗 [Revora — Used-Car Price Estimator](https://github.com/Kaushal1712/Revora)
 
@@ -89,7 +89,7 @@ An end-to-end machine learning platform trained on **15,602 vehicle listings** f
 
 `Python` `Scikit-learn` `FastAPI` `Streamlit` `Redis` `SQLite` `Docker`
 
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kaushal1712/Revora)
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SohamSadakal31/Revora)
 
 ### 📚 [IntelliStudy AI — Multi-Document RAG Assistant](https://github.com/Kaushal1712/IntelliStudy-AI)
 
@@ -97,7 +97,7 @@ A multi-PDF learning assistant featuring six study modes, context-aware follow-u
 
 `Python` `LangChain` `ChromaDB` `OpenAI` `Streamlit`
 
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kaushal1712/IntelliStudy-AI)
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SohamSadakal31/IntelliStudy-AI)
 
 <p align="right">
   <a href="https://github.com/SohamSadakal31?tab=repositories">Explore all repositories →</a>
